@@ -1,71 +1,86 @@
 <h1 align="center">Hi 👋, I'm Sagar B J</h1>
-<h3 align="center">A passionate Full Stack Developer from India</h3>
+<h3 align="center">🚀 MERN Stack Developer | Full Stack Engineer from India</h3>
 
 <img align="right" height="180" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" />
 
-- 🔭 I’m currently working on **Expense Tracker and Cashfree integration**  
-- 🌱 I’m currently learning **Backend Optimization & DevOps**  
-- 💬 Ask me about **JavaScript, Node.js, Express, Java, Python, REST APIs, Full Stack Development**  
-- 📫 How to reach me: **sagarbj001@gmail.com**  
-- 📱 WhatsApp: **+91 8277334654**  
-- ⚡ Fun fact: I love building scalable apps from scratch  
+---
+
+### 👨‍💻 About Me
+
+- 🔭 Currently working on **Expense Tracker & Cashfree Integration**
+- 🌱 Learning **Backend Optimization & DevOps**
+- 💬 Ask me about **MERN Stack, JavaScript, Node.js, Express, React, APIs**
+- 📫 Reach me at: **sagarbj001@gmail.com**
+- 📱 WhatsApp: **+91 8277334654**
+- ⚡ Fun fact: *I love building scalable apps from scratch*
 
 ---
 
-<h3 align="left">🚀 Live Projects:</h3>
+### 🚀 Live Projects
 
-- 💬 SeaTalk Chat App → [http://65.1.130.180:3000/signup](http://65.1.130.180:3000/signup)  
-- 💰 Expense Tracker → [http://13.233.15.15:3000/](http://13.233.15.15:3000/)  
-
----
-
-<h3 align="left">🛠️ Languages and Tools:</h3>
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="Express.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="Django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" />
-</p>
+- 🤖 AI Assistant → http://ai-assistant-sid-927s.vercel.app/  
+- 🎨 Site Sculptor → http://site-sculptor-k9s6.vercel.app/  
+- 💰 Expense Tracker → http://expensetracker-production-01f3.up.railway.app/  
 
 ---
 
-<h3 align="left">📚 Tech Summary:</h3>
+### 🛠️ Tech Stack
 
-- **Languages & Frameworks**: JavaScript, Node.js, Express.js, Java, Python, Django, HTML, CSS, Bootstrap  
-- **Databases**: MySQL, Sequelize ORM, RDS  
-- **Concepts**: OOPs, DSA, MVC Architecture, SDLC, RESTful APIs  
-- **Tools/Technologies**: Git & GitHub, Socket.io, WebSockets, JWT, bcrypt, Google Calendar API, dotenv, Cron  
-- **Cloud**: AWS EC2, S3, IAM, RDS (Basics)  
-- **Methodologies**: Agile, Debugging, Deployment, Version Control  
+#### 🚀 MERN Stack
+- **MongoDB | Express.js | React.js | Node.js**
+
+#### 💻 Languages & Frameworks
+- JavaScript (ES6+), TypeScript  
+- Node.js, Express.js  
+- React.js  
+- Python, Django  
+- Java  
+
+#### 🗄️ Databases
+- MySQL  
+- MongoDB  
+- AWS RDS  
+
+#### ⚙️ Tools & Technologies
+- Git & GitHub  
+- Docker  
+- Socket.io & WebSockets  
+- JWT, bcrypt  
+- REST APIs  
+- Google Calendar API  
+- dotenv, Cron  
+
+#### ☁️ Cloud
+- AWS EC2, S3, IAM, RDS  
+
+#### 📚 Concepts
+- OOPs  
+- Data Structures & Algorithms  
+- MVC Architecture  
+- SDLC  
 
 ---
 
-<h3 align="left">📊 GitHub Stats:</h3>
+### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sagarbj3245&show_icons=true&theme=radical" alt="Sagar's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagarbj3245&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sagarbj3245&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagarbj3245&layout=compact&theme=radical" />
 </p>
-
 
 ---
 
-<h3 align="left">🌐 Let's Connect:</h3>
+### 🌐 Connect With Me
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/sagar-b-j-2855b3319/" target="blank">
-    <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="30" width="30" />
+  <a href="https://www.linkedin.com/in/sagar-b-j-2855b3319/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" />
   </a>
-  <a href="mailto:sagarbj001@gmail.com" target="blank">
-    <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail" height="30" width="30" />
+  <a href="mailto:sagarbj001@gmail.com" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="30" />
   </a>
 </p>
+
+---
+
+⭐ *If you like my work, consider giving a star to my repositories!*
