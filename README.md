@@ -1,86 +1,40 @@
-<h1 align="center">Hi 👋, I'm Sagar B J</h1>
-<h3 align="center">🚀 MERN Stack Developer | Full Stack Engineer from India</h3>
+# Hi, I'm Sagar B J 👋
+
+**Full-Stack Engineer · TypeScript · React / Next.js · Node.js · MongoDB · AWS**
+Based in Bengaluru · 1.5+ years shipping production web apps
 
 ---
 
-<!-- Developer GIF centered properly -->
+## What I do
 
-<p align="center">
-  <img height="180" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-* 🔭 Working on **Expense Tracker & Cashfree Integration**
-* 🌱 Learning **Backend Optimization & DevOps**
-* 💬 Ask me about **MERN Stack, JavaScript, Node.js, Express, React**
-* 📫 Email: **[sagarbj001@gmail.com](mailto:sagarbj001@gmail.com)**
-* 📱 WhatsApp: **+91 8277334654**
-* ⚡ *Love building scalable apps from scratch*
+- 💼 **Professionally:** Full-stack engineer building production apps for clients — [one line, e.g. "MVPs for startups: auth, payments, dashboards, APIs"]
+- 🛠️ **Currently building:** [Flagship project name] — [one line on what it does] (Next.js + TypeScript + Postgres + Docker)
+- 🤖 **Exploring:** LLM integrations, RAG, and backend performance
+- 📫 **Reach me:** sagarbj001@gmail.com · [LinkedIn](https://www.linkedin.com/in/sagar-b-j-2855b3319/)
 
 ---
 
-## 🚀 Live Projects
+## Featured projects
 
-* 🤖 AI Assistant
-  🔗 http://ai-assistant-sid-927s.vercel.app/
-
-* 🎨 Site Sculptor
-  🔗 http://site-sculptor-k9s6.vercel.app/
-
-* 💰 Expense Tracker
-  🔗 http://expensetracker-production-01f3.up.railway.app/
+| Project | What it does | Stack | Live |
+| --- | --- | --- | --- |
+| 🤖 **AI Assistant** | [One line: what problem it solves] | [e.g. React, Node, OpenAI API] | [Demo](https://ai-assistant-sid-927s.vercel.app/) |
+| 🎨 **Site Sculptor** | [One line: what it does] | [Stack] | [Demo](https://site-sculptor-k9s6.vercel.app/) |
+| 💰 **Expense Tracker** | Expense tracking with Cashfree payment integration [+ key feature] | [e.g. Node, Express, MySQL, JWT] | [Demo](https://expensetracker-production-01f3.up.railway.app/) |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech I work with
 
-### 🚀 MERN Stack
-
-**MongoDB | Express.js | React.js | Node.js**
-
-### 💻 Languages
-
-JavaScript (ES6+), TypeScript, Python, Java
-
-### ⚙️ Backend & Frameworks
-
-Node.js, Express.js, Django
-
-### 🗄️ Databases
-
-MySQL, MongoDB, AWS RDS
-
-### 🔧 Tools & Technologies
-
-Git, GitHub, Docker, Socket.io, JWT, bcrypt, REST APIs
-
-### ☁️ Cloud
-
-AWS EC2, S3, IAM
-
-### 📚 Concepts
-
-OOPs, DSA, MVC, SDLC
+**Frontend:** React, Next.js, TypeScript, Tailwind
+**Backend:** Node.js, Express, REST APIs, Socket.io, JWT auth
+**Data:** MongoDB, MySQL / PostgreSQL
+**DevOps & Cloud:** Docker, AWS (EC2, S3, IAM), Vercel, Railway, GitHub Actions
 
 ---
 
-## 🌐 Connect With Me
+## Highlights from my work
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sagar-b-j-2855b3319/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:sagarbj001@gmail.com" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="30" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⭐ If you like my work, consider giving a star!
-</p>
+- [Real win #1, e.g. "Built a payments flow handling X transactions/month"]
+- [Real win #2, e.g. "Cut API response time from Xms to Yms with caching"]
+- [Real win #3, e.g. "Shipped N client MVPs end-to-end, from schema to deploy"]
